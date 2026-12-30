@@ -14,7 +14,7 @@ pluggy==1.7.0
     # via pytest
 ptyprocess==0.7.0
     # via pexpect
-pygments==2.21.0
+pygments==2.21.1
     # via pytest
 pytest==9.2.0
     # via -r requirements/test.in
